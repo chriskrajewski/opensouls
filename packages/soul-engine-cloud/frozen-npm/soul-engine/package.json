@@ -23,7 +23,7 @@
     "handlebars": "^4.7.8",
     "open": "^9.1.0",
     "socialagi": "^0.1.9",
-    "uuid": "^9.0.1"
+    "uuid": "^14.0.2"
   },
   "description": "Create, debug, and deploy AI Souls",
   "devDependencies": {
