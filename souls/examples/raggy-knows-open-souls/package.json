@@ -23,7 +23,7 @@
     "@opensouls/pipeline": "^0.1.23",
     "@types/fs-extra": "^11.0.4",
     "fs-extra": "^11.2.0",
-    "glob": "^10.3.12",
+    "glob": "^15.0.3",
     "gpt-tokenizer": "^2.1.2",
     "tsx": "^4.7.2"
   }
